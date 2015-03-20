@@ -44,10 +44,6 @@ I have packaged for RHEL/CentOS 5 & 6 and there is a .src.rpm you can build for 
 
 # Support & Contributions
 
-Have a read of the [[Troubleshooting]] page before asking for support.
+Have a read of the [[Troubleshooting]] page before asking for support, then open an issue in the tracker if still unsure or if you believe you're found a bug,
 
-Email the [mailing list](http://lists.jethrocarr.com/mailman/listinfo/oss-namedmanager) and get help from the author and the community.
-
-If you have a bug, feel free to open an issue in the project issue tracker.
-
-You should also read [[Contributions]] if you're wanting to submit back to this project.
+Pull requests are welcome, note that this application (and any contributions) are under the GNU AGPL license.
