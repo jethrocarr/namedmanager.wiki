@@ -37,7 +37,7 @@ With NamedManager, the usual Bind slave replication isn't used for zones, instea
 
 # Getting Started
 
-To get started with NamedManager, start by reading the [[Installation]] wiki page.
+To get started with NamedManager, start by reading the [[Installation]] wiki page. If you are already using NamedManager and want to upgrade, see [[Upgrading]].
 
 I have packaged for RHEL/CentOS 5 & 6 and there is a .src.rpm you can build for other platforms as desired.
 
