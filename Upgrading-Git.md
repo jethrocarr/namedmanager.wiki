@@ -21,7 +21,7 @@ Database upgrades are necessary from time-to-time. You know when they are requir
 To upgrade the database, an easy to use script has been provided, which reads the settings in your configuration file, checks the current schema version of the database and then applies all the database configuration changes that are required.
 
 ~~~
-$ resources/schema_update.pl ­-s sql/ ­-c htdocs/include/config-settings.php -v
+$ resources/schema_update.pl -s sql/ -c htdocs/include/config-settings.php -v
 ~~~
 
 The key options are:
