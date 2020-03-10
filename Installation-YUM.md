@@ -7,8 +7,8 @@
   
 The sample environment information as follows: 
 
-+ my.sample.com (172.16.0.10) is the domain server with __Bind 9__
-+ db.sample.com (172.16.0.11) is the database server with __MySQL 5.7__
++ Server my.sample.com (172.16.0.10) is the domain server with __Bind 9__
++ Server db.sample.com (172.16.0.11) is the database server with __MySQL 5.7__
 
 ## Prepare the domain server
 
@@ -38,7 +38,7 @@ zone "sample.com" IN {
     type master;
     file "sample.com.zone"
     allow-update { none; };
-}
+};
 ```
 
 According to the defination of _/etc/named.rfc1912.zones_, make the domain name records file as _/var/named/sample.com.zone_: 
